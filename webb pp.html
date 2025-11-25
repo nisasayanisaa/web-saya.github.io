@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Perusahaan Aksesoris</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+  <style>
+    header {
+      background: #e91e63;
+      color: #fff;
+      padding: 80px 0;
+    }
+    .section-title {
+      font-weight: bold;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    footer {
+      background: #f1f1f1;
+      padding: 20px 0;
+      text-align: center;
+      margin-top: 40px;
+    }
+      /* Warna baru elegan: Rose Gold + Soft Cream */
+    body { background:#fff8f6; }
+    header { background:#b76e79; }
+    .section-title { color:#b76e79; }
+    .card { transition:transform .3s, box-shadow .3s; border-radius:15px; }
+    .card:hover { transform:translateY(-10px); box-shadow:0 8px 20px rgba(0,0,0,0.2); }
+    img:hover { transform:scale(1.05); transition:.3s; }
+    .icon-hover { transition:.3s; }
+    .icon-hover:hover { color:#b76e79; transform:scale(1.2); }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER / HERO -->
+  <header class="text-center">
+    <div class="container">
+      <img src="https://i.pinimg.com/736x/85/14/fc/8514fc6fddaf821c88dc62f20d30c3ab.jpg" alt="Logo Perusahaan" width="120" class="mb-3">
+      <h1 class="display-4"><i class="icon-hover fas fa-gem mr-2"></i>Almaira Aksesoris</h1>
+      <p class="lead">Tampil Cantik dengan Sentuhan Aksesoris Elegan</p>
+    </div>
+  </header>
+
+  <!-- TENTANG KAMI -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Tentang Kami</h2>
+      <p class="text-center">Almaira Aksesoris adalah perusahaan yang menyediakan berbagai aksesoris trendi seperti gelang, kalung, cincin, anting, serta aksesoris fashion lainnya. Kami berkomitmen menghadirkan produk berkualitas tinggi dengan desain stylish dan harga terjangkau.</p>
+    </div>
+  </section>
+
+  <!-- VISI MISI -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Visi & Misi</h2>
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <h4>Visi</h4>
+          <p>Menjadi brand aksesoris terpopuler dan terpercaya di Indonesia.</p>
+        </div>
+        <div class="col-md-6">
+          <h4>Misi</h4>
+          <ul>
+            <li>Menyediakan beragam aksesoris berkualitas.</li>
+            <li>Hadir dengan desain modern dan elegan.</li>
+            <li>Mengutamakan kenyamanan dan kepuasan pelanggan.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK / LAYANAN -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Produk Kami</h2>
+      <div class="row mt-4">
+        <div class="col-md-4 mb-3">
+          <div class="card p-3 shadow-sm text-center">
+            <img src="https://i.pinimg.com/1200x/3d/90/98/3d9098800e2982617e0d1c5467eba45d.jpg" class="card-img-top mb-3" alt="Gelang">
+            <h5>Gelang</h5>
+            <p>Gelang cantik dengan material premium.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card p-3 shadow-sm text-center">
+            <img src="https://i.pinimg.com/736x/3d/52/92/3d529206c926c22a3f95c3b6c4e7309d.jpg" class="card-img-top mb-3" alt="Kalung">
+            <h5>Kalung</h5>
+            <p>Kalung elegan untuk mempercantik penampilan.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card p-3 shadow-sm text-center">
+            <img src="https://i.pinimg.com/736x/d3/3a/c0/d33ac04849756d3eed765906e360f58d.jpg" class="card-img-top mb-3" alt="Anting">
+            <h5>Anting</h5>
+            <p>Anting stylish dengan desain modern.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Kontak Kami</h2>
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <h5>Informasi Kontak</h5>
+          <p><strong>Alamat:</strong> Jl. Melati No. 25, Jakarta</p>
+          <p><strong>Email:</strong> almairaaksesoris@gmail.com</p>
+          <p><strong>Telepon:</strong> 0812-3456-6789</p>
+        </div>
+        <div class="col-md-6">
+          <h5>Formulir Kontak</h5>
+          <form>
+            <div class="form-group">
+              <label>Nama</label>
+              <input type="text" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label>Pesan</label>
+              <textarea class="form-control" rows="4" required></textarea>
+            </div>
+            <button class="btn btn-pink btn-block" style="background:#e91e63; color:#fff;">Kirim</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Almaira Aksesoris. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <!-- GALLERY -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Gallery Produk</h2>
+      <div class="row mt-4">
+        <div class="col-md-3 mb-3"><img src="https://i.pinimg.com/736x/bf/6f/61/bf6f61070c128fd5b65b88b914ad3f75.jpg" class="img-fluid rounded shadow-sm"></div>
+        <div class="col-md-3 mb-3"><img src="https://i.pinimg.com/736x/1b/d8/50/1bd8501885c361ab207ff37e3000a5b7.jpg" class="img-fluid rounded shadow-sm"></div>
+        <div class="col-md-3 mb-3"><img src="https://i.pinimg.com/736x/ad/0a/a0/ad0aa027d97c878b7fd916af50d532b6.jpg" class="img-fluid rounded shadow-sm"></div>
+        <div class="col-md-3 mb-3"><img src="https://i.pinimg.com/736x/3c/73/f3/3c73f3102e52bd8a3a32f36eac99adc7.jpg" class="img-fluid rounded shadow-sm"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAMBAHAN PRODUK -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Produk Tambahan</h2>
+      <div class="row mt-4">
+        <div class="col-md-4 mb-3"><div class="card p-3 shadow-sm text-center"><img src="https://i.pinimg.com/736x/e7/ff/ac/e7ffac9c6b4e5646d8b0e0af47c3e501.jpg" class="card-img-top mb-3"><h5>Cincin</h5><p>Cincin elegan dengan bahan premium.</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card p-3 shadow-sm text-center"><img src="https://i.pinimg.com/1200x/72/48/90/724890ae0dc9ddf633dec39e5a8b199a.jpg" class="card-img-top mb-3"><h5>Bros</h5><p>Aksesoris bros cantik dengan desain unik.</p></div></div>
+        <div class="col-md-4 mb-3"><div class="card p-3 shadow-sm text-center"><img src="https://i.pinimg.com/736x/16/10/9e/16109e6ed003153d77753c1cf2a77cf4.jpg" class="card-img-top mb-3"><h5>Hairpin</h5><p>Pemercantik rambut dengan gaya modern.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDER / BANNER -->
+  <section class="hero-slider">
+    <div id="heroCarousel" class="carousel slide" data-ride="carousel">
+      <ol class="carousel-indicators">
+        <li data-target="#heroCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#heroCarousel" data-slide-to="1"></li>
+        <li data-target="#heroCarousel" data-slide-to="2"></li>
+      </ol>
+      <div class="carousel-inner">
+        <div class="carousel-item active"><img src="banner1.jpg" class="d-block w-100"></div>
+        <div class="carousel-item"><img src="banner2.jpg" class="d-block w-100"></div>
+        <div class="carousel-item"><img src="banner3.jpg" class="d-block w-100"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGO BARU PLACEHOLDER -->
+  <!-- Ganti file logo-perusahaan.png dengan logo asli Anda -->
+
+</body>
+</html>
